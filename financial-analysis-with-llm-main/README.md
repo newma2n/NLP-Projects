@@ -26,7 +26,7 @@ The application uses a combination of Language model, natural language processin
 
 **Clone the Repository:**
 ```bash
-git clone https://github.com/babdulhakim2/financial-analysis-with-llm.git
+git clone https://github.com/newma2n/NLP-Projects/tree/master/financial-analysis-with-llm-main
 cd financial-analysis-with-llm
 
 pip install -r requirements.txt
