@@ -5,11 +5,14 @@ import pandas as pd
 import os
 import uuid
 import json
+from dotenv import load_dotenv  # <- pour lire les variables d'environnement
 
 # -------------------------------
 # CONFIG
 # -------------------------------
-HF_TOKEN = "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"  # <<< Ton vrai token HuggingFace
+load_dotenv()  # charge les variables depuis le fichier .env
+
+HF_TOKEN = os.getenv("HF_TOKEN")  # Token HuggingFace lu depuis .env
 MODEL_REPO = "google/flan-t5-base"  # modèle public stable
 
 # -------------------------------
